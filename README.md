@@ -317,9 +317,11 @@ No personally identifiable information (PII), student records, or institutional 
 
 ---
 
-## License
+## Copyright
 
-This project is licensed under the MIT License. See the `LICENSE` file for additional information.
+Copyright © 2026 Leslie Baez.
+
+This repository is provided for portfolio and educational purposes. Please do not redistribute or reuse substantial portions without permission.
 
 ---
 
