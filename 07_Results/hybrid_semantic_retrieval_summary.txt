@@ -1,0 +1,86 @@
+PHASE 3 HYBRID SEMANTIC RETRIEVAL RESULTS
+============================================================
+Classification model: TF-IDF Logistic Regression
+Routing enhancement: High-confidence domain rules
+Embedding model: sentence-transformers/all-MiniLM-L6-v2
+Knowledge-base documents: 8
+Categories represented: 8
+Test queries: 8
+Correct retrievals: 8
+Retrieval accuracy: 1.0000
+Average similarity score: 0.5760
+Average end-to-end time: 0.014793 seconds
+
+RETRIEVAL TEST RESULTS
+
+Query: How do I submit the FAFSA and add my school?
+Expected category: FAFSA
+Selected category: FAFSA
+Routing method: High-confidence domain rule
+Retrieved category: FAFSA
+Document: DOC-001 — FAFSA Application Overview
+Similarity score: 0.6973
+Correct: True
+
+Query: Why was I selected for verification and what documents do I need?
+Expected category: Verification
+Selected category: Verification
+Routing method: High-confidence domain rule
+Retrieved category: Verification
+Document: DOC-002 — Verification Guidance
+Similarity score: 0.4701
+Correct: True
+
+Query: Can I keep receiving aid if I am not meeting satisfactory academic progress?
+Expected category: SAP
+Selected category: SAP
+Routing method: High-confidence domain rule
+Retrieved category: SAP
+Document: DOC-003 — Satisfactory Academic Progress Overview
+Similarity score: 0.3632
+Correct: True
+
+Query: What do I need to do before receiving a federal student loan?
+Expected category: Loans
+Selected category: Loans
+Routing method: High-confidence domain rule
+Retrieved category: Loans
+Document: DOC-004 — Federal Direct Loan Overview
+Similarity score: 0.6614
+Correct: True
+
+Query: Am I eligible for a Pell Grant and do I have to repay it?
+Expected category: Grants
+Selected category: Grants
+Routing method: High-confidence domain rule
+Retrieved category: Grants
+Document: DOC-005 — Federal Pell Grant Overview
+Similarity score: 0.7147
+Correct: True
+
+Query: Do I need to report an outside scholarship to my financial aid office?
+Expected category: Scholarships
+Selected category: Scholarships
+Routing method: High-confidence domain rule
+Retrieved category: Scholarships
+Document: DOC-006 — Scholarship Overview
+Similarity score: 0.5943
+Correct: True
+
+Query: When will my financial aid be applied to my tuition charges?
+Expected category: Disbursement
+Selected category: Disbursement
+Routing method: High-confidence domain rule
+Retrieved category: Disbursement
+Document: DOC-007 — Financial Aid Disbursement Overview
+Similarity score: 0.5671
+Correct: True
+
+Query: When will I receive the remaining money after my school charges are paid?
+Expected category: Refunds
+Selected category: Refunds
+Routing method: High-confidence domain rule
+Retrieved category: Refunds
+Document: DOC-008 — Financial Aid Refund and Credit Balance Overview
+Similarity score: 0.5398
+Correct: True

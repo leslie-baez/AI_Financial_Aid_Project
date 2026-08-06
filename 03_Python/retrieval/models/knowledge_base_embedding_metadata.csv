@@ -1,0 +1,9 @@
+document_id,title,category_id,category_name,source,url
+DOC-001,FAFSA Application Overview,1,FAFSA,Federal Student Aid,https://studentaid.gov/h/apply-for-aid/fafsa
+DOC-002,Verification Guidance,2,Verification,Federal Student Aid Handbook,https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/application-and-verification-guide/ch4-verification-updates-and-corrections
+DOC-003,Satisfactory Academic Progress Overview,3,SAP,Federal Student Aid,https://studentaid.gov/understand-aid/eligibility/staying-eligible
+DOC-004,Federal Direct Loan Overview,4,Loans,Federal Student Aid,https://studentaid.gov/understand-aid/types/loans
+DOC-005,Federal Pell Grant Overview,5,Grants,Federal Student Aid,https://studentaid.gov/understand-aid/types/grants/pell
+DOC-006,Scholarship Overview,6,Scholarships,Federal Student Aid,https://studentaid.gov/understand-aid/types/scholarships
+DOC-007,Financial Aid Disbursement Overview,7,Disbursement,Federal Student Aid Handbook,https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2024-2025/vol4/ch2-disbursing-fsa-funds
+DOC-008,Financial Aid Refund and Credit Balance Overview,8,Refunds,Federal Student Aid Handbook,https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2024-2025/vol4/ch2-disbursing-fsa-funds

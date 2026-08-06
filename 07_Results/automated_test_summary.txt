@@ -1,0 +1,38 @@
+AidPilot Phase 5 Automated Testing Summary
+
+Execution Date: July 20, 2026 at 08:50 PM
+
+OVERALL RESULTS
+Total tests executed: 40
+Passed: 39
+Passed with observation: 0
+Failed: 1
+Completed without runtime error: 40 of 40
+Total suite execution time: 3.6093 seconds
+Average retrieval time: 0.0109 seconds
+Maximum retrieval time: 0.0332 seconds
+
+CORE END-TO-END VALIDATION
+Core tests: 32
+Core tests passed: 32
+Core category-and-document accuracy: 100.00%
+
+ROBUSTNESS VALIDATION
+Robustness tests: 8
+Robustness tests completed without error: 8
+Robustness completion rate: 100.00%
+
+INTERPRETATION
+The core tests evaluate whether AidPilot routes each inquiry to the expected
+financial aid category and retrieves the expected knowledge-base document.
+The robustness tests evaluate whether the backend completes without crashing
+when questions contain vague language, typographical errors, mixed topics,
+informal wording, or out-of-domain content.
+
+LIMITATION
+The current proof-of-concept knowledge base contains one primary document per
+financial aid category. Therefore, a correct document match primarily confirms
+category routing and successful retrieval. It does not yet represent difficult
+ranking among multiple documents in the same category.
+
+Detailed results: 07_Results/phase5_automated_test_results.csv

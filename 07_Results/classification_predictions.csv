@@ -1,0 +1,401 @@
+Inquiry_ID,Inquiry_Text,Category,Predicted_Category,Confidence_Score,Correct
+INQ-01396,"Good morning, I missed something related to scholarship check. Can it be fixed? The donor mailed a check to the school.",Scholarships,Scholarships,0.7973533618229051,True
+INQ-00937,"Hi, Can you check what is going on with loan fees?",Loans,Loans,0.7016406723817238,True
+INQ-00216,"Hi, I missed something related to submitting the FAFSA. Can it be fixed?",FAFSA,FAFSA,0.6431488123511947,True
+INQ-01897,"This is my first semester, and why am I having trouble with refund hold?",Refunds,Refunds,0.4763414483419042,True
+INQ-01498,I'm a new student and i am confused about scholarship check and need the next step.,Scholarships,Scholarships,0.5916909642954189,True
+INQ-00508,"This is my first semester, and can you check what is going on with withdrawals? I failed two classes last semester.",SAP,SAP,0.7121800260593627,True
+INQ-00250,"Hi, Can you check what is going on with FAFSA for next academic year?",FAFSA,FAFSA,0.6482071725212071,True
+INQ-01543,Why am I having trouble with partial disbursement? One class starts later than the others.,Disbursement,Disbursement,0.852779432015112,True
+INQ-01210,"Good morning, I don't understand why grant eligibility changed. My Pell Grant amount is lower than before.",Grants,Grants,0.9318760905209117,True
+INQ-00158,"Hi, Does FAFSA confirmation page change if I am enrolled part time?",FAFSA,FAFSA,0.49842179879592613,True
+INQ-01297,I'm worried because i got an email about scholarship application. What does it mean?,Scholarships,Scholarships,0.6426352572707537,True
+INQ-01627,"Hi, I don't understand why financial aid disbursement changed.",Disbursement,Disbursement,0.49120785765853997,True
+INQ-00038,"I need this for my classes, so my account shows an issue with FAFSA confirmation page. What do I do next?",FAFSA,FAFSA,0.5323822642787647,True
+INQ-00914,I'm returning after a break and my account shows an issue with loan disbursement. What do I do next?,Loans,Loans,0.3971519722306793,True
+INQ-00385,"Hi, I submitted something for rejected documents, but I do not see an update.",Verification,Verification,0.5313967312965349,True
+INQ-00328,I'm a new student and where can I find information about conflicting information? The form keeps getting rejected.,Verification,Verification,0.7857286520744657,True
+INQ-00721,"Hello, I am confused about financial aid warning and need the next step. I have medical documentation for my appeal.",SAP,SAP,0.7614855939024384,True
+INQ-00069,I'm a new student and can I still receive aid while waiting on FAFSA contributor invite?,FAFSA,FAFSA,0.5433991818791502,True
+INQ-00813,Where can I find information about parent PLUS loan?,Loans,Loans,0.6768794630036825,True
+INQ-01328,I'm returning after a break and how do I handle scholarship award letter? I want to know if this affects my other aid.,Scholarships,Scholarships,0.8079090166223653,True
+INQ-01131,I'm a new student and where can I find information about grant eligibility? I am taking summer classes too.,Grants,Grants,0.8534129571703464,True
+INQ-01575,"I already submitted my paperwork, but can you check what is going on with class schedule change?",Disbursement,Disbursement,0.591806781957268,True
+INQ-00476,"Hello, I missed something related to identity verification. Can it be fixed?",Verification,Verification,0.5840995059932232,True
+INQ-00609,I'm a new student and can you explain repeated courses?,SAP,SAP,0.5560692033628748,True
+INQ-01825,I'm worried because i don't understand why book refund changed.,Refunds,Refunds,0.610970834269723,True
+INQ-01147,"This is my first semester, and i submitted something for state grant, but I do not see an update.",Grants,Grants,0.5294685623029921,True
+INQ-00851,"Good morning, Why am I having trouble with loan eligibility? I want to cancel part of the loan.",Loans,Loans,0.8322904535038684,True
+INQ-01718,"Good morning, Where can I find information about delayed disbursement?",Disbursement,Disbursement,0.6056524741230284,True
+INQ-01929,I think there is a mistake with financial aid refund.,Refunds,Refunds,0.6494874978650196,True
+INQ-00775,"This is my first semester, and i submitted something for loan repayment, but I do not see an update.",Loans,Loans,0.5139908900463376,True
+INQ-00814,"I already submitted my paperwork, but why am I having trouble with loan disbursement?",Loans,Loans,0.5547538603804354,True
+INQ-01937,I'm returning after a break and can you explain wrong bank account?,Refunds,Refunds,0.5307837431170734,True
+INQ-01577,"Hello, Who do I contact about fees paid by aid?",Disbursement,Disbursement,0.6130057642002484,True
+INQ-00637,"I need this for my classes, so what should I do about regaining eligibility?",SAP,SAP,0.5707818316192421,True
+INQ-00539,"I already submitted my paperwork, but can you tell me why fa warning is still pending?",SAP,Disbursement,0.17055982815935378,False
+INQ-01421,"Hi, I am confused about emergency scholarship and need the next step.",Scholarships,Scholarships,0.5705293898057198,True
+INQ-01602,"I need this for my classes, so where can I find information about aid paying tuition?",Disbursement,Disbursement,0.5954044183600413,True
+INQ-00405,"Good morning, I submitted something for tax transcript, but I do not see an update.",Verification,Verification,0.5040159238438705,True
+INQ-01054,"Hello, I don't understand why Pell Grant amount changed.",Grants,Grants,0.853575279820399,True
+INQ-00245,"This is my first semester, and i submitted something for FAFSA deadline, but I do not see an update.",FAFSA,FAFSA,0.5392185545277952,True
+INQ-01989,"I already submitted my paperwork, but is there a deadline for refund returned? My aid paid tuition but I have not received the remaining balance.",Refunds,Refunds,0.9079797580882977,True
+INQ-00152,"I already submitted my paperwork, but i missed something related to student aid index. Can it be fixed?",FAFSA,FAFSA,0.40790669692218073,True
+INQ-00040,"Hello, Where can I find information about fafsa confirmation page?",FAFSA,FAFSA,0.5500260679784904,True
+INQ-00503,"I already submitted my paperwork, but what does financial aid suspension mean? I failed two classes last semester.",SAP,SAP,0.838331571777817,True
+INQ-01391,Can you check what is going on with thank you letter?,Scholarships,Scholarships,0.5941979945111265,True
+INQ-01524,"I need this for my classes, so i missed something related to fees paid by aid. Can it be fixed? My classes already started.",Disbursement,Disbursement,0.6545737757904699,True
+INQ-01395,"Good morning, Is there a deadline for scholarship reducing loans?",Scholarships,Scholarships,0.7841276783633285,True
+INQ-00432,"Hi, Can I still receive aid while waiting on income verification?",Verification,Verification,0.5985742890724645,True
+INQ-00713,I'm returning after a break and what documents are needed for SAP appeal? I have medical documentation for my appeal.,SAP,SAP,0.8770301414655504,True
+INQ-00799,"I already submitted my paperwork, but can you tell me why half-time enrollment is still pending?",Loans,Loans,0.4804245428490038,True
+INQ-00095,"This is my first semester, and what documents are needed for FAFSA signature? I used last year's application by accident.",FAFSA,FAFSA,0.8594893137127185,True
+INQ-00298,"Hello, My situation changed. Do I need to update anything for verification processing time?",Verification,Verification,0.44402208320246833,True
+INQ-00213,"Good morning, I missed something related to FAFSA renewal. Can it be fixed? I used last year's application by accident.",FAFSA,FAFSA,0.8377113346144898,True
+INQ-00652,"Hi, Can you check what is going on with appeal documents?",SAP,SAP,0.6120373808147364,True
+INQ-01566,I'm returning after a break and can aid paying tuition affect my financial aid? One class starts later than the others.,Disbursement,Disbursement,0.8230731716600956,True
+INQ-00493,"Hello, I think there is a mistake with verification documents. My parent did not file taxes.",Verification,Verification,0.8378519849275197,True
+INQ-01489,I'm a new student and what should I do about scholarship check? I want to know if this affects my other aid.,Scholarships,Scholarships,0.8451776464171993,True
+INQ-01726,I'm returning after a break and what documents are needed for account balance? My aid shows pending but my balance is due.,Disbursement,Disbursement,0.7999745494538505,True
+INQ-00549,"Good morning, I don't understand why GPA requirement changed.",SAP,SAP,0.4029299400634052,True
+INQ-00777,"I already submitted my paperwork, but can you check what is going on with loan repayment? I want to cancel part of the loan.",Loans,Loans,0.8438831150969722,True
+INQ-01174,I'm a new student and what does grant refund mean? My enrollment changed after census.,Grants,Grants,0.7725153383806463,True
+INQ-01947,I'm returning after a break and i think there is a mistake with remaining balance.,Refunds,Refunds,0.33237458707093864,True
+INQ-00444,"I'm returning after a break and i submitted something for uploading documents, but I do not see an update.",Verification,Verification,0.5023774675516759,True
+INQ-01106,I'm a new student and who do I contact about part-time grant? My Pell Grant amount is lower than before.,Grants,Grants,0.9336509902600785,True
+INQ-00104,I'm a new student and how long does FAFSA deadline usually take?,FAFSA,FAFSA,0.5887537051169864,True
+INQ-01038,I'm worried because how do I handle book assistance?,Grants,Grants,0.46157613012940724,True
+INQ-01630,"This is my first semester, and where can I find information about account balance?",Disbursement,Disbursement,0.5133032283294184,True
+INQ-01033,"This is my first semester, and can you check what is going on with Cal Grant? My Pell Grant amount is lower than before.",Grants,Grants,0.9076634525468286,True
+INQ-00395,"I'm returning after a break and i submitted something for verification processing time, but I do not see an update.",Verification,Verification,0.5186006187232106,True
+INQ-00294,"Hi, Is there a deadline for identity verification?",Verification,Verification,0.7221711848368197,True
+INQ-00389,"Hi, What should I do about parent tax information?",Verification,Verification,0.5855665332971349,True
+INQ-00582,I'm a new student and what happens if I ignore the request about repeated courses?,SAP,SAP,0.5108341293912796,True
+INQ-01006,"This is my first semester, and what documents are needed for part-time grant?",Grants,Grants,0.5101927769199995,True
+INQ-00970,I don't understand why half-time enrollment changed.,Loans,Loans,0.5583471860252746,True
+INQ-00527,I think there is a mistake with pace completion rate. I have medical documentation for my appeal.,SAP,SAP,0.840713012066251,True
+INQ-00129,"Good morning, I think there is a mistake with FAFSA renewal. My FAFSA says processed but my school does not show it.",FAFSA,FAFSA,0.9020294381274438,True
+INQ-00470,What documents are needed for uploading documents?,Verification,Verification,0.5607923384468374,True
+INQ-01394,I'm a new student and how long does thank you letter usually take? The scholarship is not showing on my account.,Scholarships,Scholarships,0.8760949354459278,True
+INQ-00871,I'm worried because who do I contact about half-time enrollment?,Loans,Loans,0.5764887278424768,True
+INQ-01438,"Hi, I don't understand why scholarship application changed. I want to know if this affects my other aid.",Scholarships,Scholarships,0.8802301621763056,True
+INQ-00457,"Good morning, I submitted something for parent tax information, but I do not see an update.",Verification,Verification,0.49732122320879035,True
+INQ-00683,I'm returning after a break and my situation changed. Do I need to update anything for academic plan? I changed majors and now I am near maximum timeframe.,SAP,SAP,0.8474759803059593,True
+INQ-01754,"This is my first semester, and how long does refund returned usually take? My aid paid tuition but I have not received the remaining balance.",Refunds,Refunds,0.8725002952684127,True
+INQ-00146,I'm worried because how long does FAFSA signature usually take?,FAFSA,FAFSA,0.569974234893753,True
+INQ-00170,"I already submitted my paperwork, but i am confused about FAFSA not matching my information and need the next step. I am not sure if my parent accepted the contributor invite.",FAFSA,FAFSA,0.8852380432223507,True
+INQ-01012,I'm a new student and i think there is a mistake with grant adjustment.,Grants,Grants,0.6434821671653325,True
+INQ-00219,I'm returning after a break and can you check what is going on with missing FAFSA? I used last year's application by accident.,FAFSA,FAFSA,0.6738782879838517,True
+INQ-00085,"Good morning, What should I do about submitting the FAFSA?",FAFSA,FAFSA,0.7052591382086152,True
+INQ-00054,"Good morning, Why am I having trouble with adding my school code?",FAFSA,FAFSA,0.5537694437215068,True
+INQ-01625,What happens if I ignore the request about delayed disbursement?,Disbursement,Disbursement,0.5785909181594427,True
+INQ-00160,I'm a new student and can you explain adding my school code?,FAFSA,FAFSA,0.6127833575673125,True
+INQ-01841,"I already submitted my paperwork, but i am confused about remaining balance and need the next step.",Refunds,Refunds,0.377047730667014,True
+INQ-01964,I'm worried because can you check what is going on with missing refund? I already picked a refund method.,Refunds,Refunds,0.8448649810392276,True
+INQ-00467,I'm a new student and i think there is a mistake with tax transcript.,Verification,Verification,0.3893489972391842,True
+INQ-01728,"Good morning, Can you explain aid paying tuition?",Disbursement,Disbursement,0.6835598382168004,True
+INQ-01466,"Hello, Who do I contact about scholarship reducing loans?",Scholarships,Scholarships,0.8352677353641823,True
+INQ-01685,"Hello, What documents are needed for financial aid disbursement?",Disbursement,Disbursement,0.5143085297754,True
+INQ-01619,"I need this for my classes, so can I still receive aid while waiting on delayed disbursement?",Disbursement,Disbursement,0.5872742254422566,True
+INQ-00741,"I already submitted my paperwork, but i think there is a mistake with major change while on SAP.",SAP,SAP,0.6078429161654109,True
+INQ-00540,"I submitted something for regaining eligibility, but I do not see an update.",SAP,SAP,0.5107642718654022,True
+INQ-01443,I'm a new student and what documents are needed for scholarship posting? I want to know if this affects my other aid.,Scholarships,Scholarships,0.8441803428614079,True
+INQ-01116,"Hi, Can summer Pell affect my financial aid?",Grants,Grants,0.5288516953163441,True
+INQ-00888,"I already submitted my paperwork, but i got an email about half-time enrollment. What does it mean?",Loans,Loans,0.530615217144917,True
+INQ-01581,"Good morning, How long does account balance usually take?",Disbursement,Disbursement,0.5373974179506662,True
+INQ-00382,I'm returning after a break and can you tell me why non-filing letter is still pending?,Verification,Verification,0.5644873532134838,True
+INQ-01390,"Good morning, I submitted something for scholarship posting, but I do not see an update.",Scholarships,Scholarships,0.6502157554637991,True
+INQ-01017,"Good morning, Does dropped class and grant change if I am enrolled part time? My enrollment changed after census.",Grants,Grants,0.8010922859581464,True
+INQ-00595,"Hi, What documents are needed for financial aid warning?",SAP,SAP,0.45439041222055665,True
+INQ-00858,"I already submitted my paperwork, but is there a deadline for loan disbursement? I want to cancel part of the loan.",Loans,Loans,0.839245983504429,True
+INQ-00803,"Hello, Why am I having trouble with student loan application?",Loans,Loans,0.5732045729041015,True
+INQ-00071,"Good morning, I submitted something for parent information, but I do not see an update. I used last year's application by accident.",FAFSA,FAFSA,0.6941978705529911,True
+INQ-00746,"This is my first semester, and what does financial aid warning mean?",SAP,SAP,0.49219924183174657,True
+INQ-01319,"Good morning, I got an email about scholarship refund. What does it mean?",Scholarships,Scholarships,0.6391304261216129,True
+INQ-00913,"I already submitted my paperwork, but how do I handle loan limit?",Loans,Loans,0.4908366044964723,True
+INQ-01347,"Good morning, How long does scholarship reducing loans usually take? I want to know if this affects my other aid.",Scholarships,Scholarships,0.8427866333518224,True
+INQ-01960,I'm worried because i need help with book refund.,Refunds,Refunds,0.6240553737829756,True
+INQ-01995,I'm returning after a break and i don't understand why missing refund changed. I already picked a refund method.,Refunds,Refunds,0.8892931716526188,True
+INQ-00740,"I already submitted my paperwork, but can I still receive aid while waiting on academic plan?",SAP,SAP,0.35970342742345324,True
+INQ-00735,I'm worried because is there a deadline for major change while on SAP? I changed majors and now I am near maximum timeframe.,SAP,SAP,0.9408057191418054,True
+INQ-00703,I'm a new student and i think there is a mistake with failed classes. I changed majors and now I am near maximum timeframe.,SAP,SAP,0.9047844196869832,True
+INQ-00750,"I need this for my classes, so is there a deadline for pace completion rate?",SAP,SAP,0.48748074363039867,True
+INQ-00163,"I need this for my classes, so i think there is a mistake with student aid index. I am not sure if my parent accepted the contributor invite.",FAFSA,FAFSA,0.8217428406321424,True
+INQ-01351,"This is my first semester, and i missed something related to merit scholarship. Can it be fixed?",Scholarships,Scholarships,0.5232913489259652,True
+INQ-00103,I missed something related to dependency status. Can it be fixed?,FAFSA,FAFSA,0.5421152554249739,True
+INQ-00347,"I need this for my classes, so can tax transcript affect my financial aid?",Verification,Verification,0.4001211171503333,True
+INQ-00417,I'm worried because how long does rejected documents usually take?,Verification,Verification,0.46878798297872165,True
+INQ-00512,"Hi, I think there is a mistake with financial aid suspension. I failed two classes last semester.",SAP,SAP,0.813887498263494,True
+INQ-00189,"Hello, What happens if I ignore the request about parent information?",FAFSA,FAFSA,0.3295721080814481,True
+INQ-00686,"Hi, Where can I find information about financial aid warning? I have medical documentation for my appeal.",SAP,SAP,0.7810755322972684,True
+INQ-01488,"This is my first semester, and my situation changed. Do I need to update anything for thank you letter? The scholarship is not showing on my account.",Scholarships,Scholarships,0.8755610732687008,True
+INQ-01374,I'm a new student and what documents are needed for scholarship posting? The scholarship is not showing on my account.,Scholarships,Scholarships,0.891215633359777,True
+INQ-01642,I'm returning after a break and why am I having trouble with class schedule change? One class starts later than the others.,Disbursement,Disbursement,0.852987280973195,True
+INQ-01578,"This is my first semester, and i need help with financial aid disbursement.",Disbursement,Disbursement,0.5329399697662082,True
+INQ-01193,"I already submitted my paperwork, but i submitted something for book assistance, but I do not see an update. I am taking summer classes too.",Grants,Grants,0.6439716385403069,True
+INQ-01468,I'm worried because can I still receive aid while waiting on scholarship eligibility?,Scholarships,Scholarships,0.39207509267793317,True
+INQ-00915,"Hi, I got an email about loan disbursement. What does it mean? I am not sure if I need to be half time.",Loans,Loans,0.8635266791390107,True
+INQ-00872,I'm worried because what does half-time enrollment mean? I am not sure if I need to be half time.,Loans,Loans,0.7880865991084325,True
+INQ-01307,"Hi, Can emergency scholarship affect my financial aid?",Scholarships,Scholarships,0.5916972841104359,True
+INQ-01760,"I already submitted my paperwork, but what does refund delay mean?",Refunds,Refunds,0.6738227669258751,True
+INQ-01422,I'm returning after a break and can you check what is going on with donor scholarship?,Scholarships,Scholarships,0.6712179249048432,True
+INQ-01382,"Hi, What documents are needed for emergency scholarship?",Scholarships,Scholarships,0.6354155020129211,True
+INQ-01423,"Hi, My account shows an issue with outside scholarship. What do I do next? The scholarship is not showing on my account.",Scholarships,Scholarships,0.8114941842762331,True
+INQ-00728,"Good morning, Does regaining eligibility change if I am enrolled part time? I failed two classes last semester.",SAP,SAP,0.7192770788827403,True
+INQ-01182,"Hello, I think there is a mistake with enrollment intensity.",Grants,Grants,0.38363074536400404,True
+INQ-01329,"Hi, What should I do about scholarship reducing loans?",Scholarships,Scholarships,0.8129792797456221,True
+INQ-01769,I'm worried because how do I handle refund delay?,Refunds,Refunds,0.6059298188019194,True
+INQ-00952,"Hello, I need help with loan fees.",Loans,Loans,0.859209112215987,True
+INQ-00806,"Hello, I am confused about parent PLUS loan and need the next step.",Loans,Loans,0.6309503212235057,True
+INQ-01747,I'm worried because i missed something related to fees paid by aid. Can it be fixed? My classes already started.,Disbursement,Disbursement,0.6654046979080245,True
+INQ-01035,"Hi, Why am I having trouble with grant eligibility? My enrollment changed after census.",Grants,Grants,0.8852171341410615,True
+INQ-01439,"This is my first semester, and my account shows an issue with scholarship eligibility. What do I do next?",Scholarships,Scholarships,0.4074022988707575,True
+INQ-00013,I'm worried because is there a deadline for missing FAFSA?,FAFSA,FAFSA,0.4352138426592836,True
+INQ-00977,"This is my first semester, and is there a deadline for unsubsidized loan?",Loans,Loans,0.6251652454187422,True
+INQ-01105,"I already submitted my paperwork, but how long does state grant usually take?",Grants,Grants,0.6788515014536577,True
+INQ-01368,I'm returning after a break and is there a deadline for scholarship portal?,Scholarships,Scholarships,0.6853804812783092,True
+INQ-00365,"I submitted something for verification documents, but I do not see an update. I uploaded documents but the checklist still shows incomplete.",Verification,Verification,0.9037844518148429,True
+INQ-01293,"Hi, Can you tell me why scholarship deadline is still pending?",Scholarships,Scholarships,0.7053178794078045,True
+INQ-01409,"I already submitted my paperwork, but how do I handle scholarship portal?",Scholarships,Scholarships,0.5408915677541116,True
+INQ-00020,"Good morning, What documents are needed for FASFA renewal?",FAFSA,FAFSA,0.22460161126032027,True
+INQ-00597,I'm a new student and what documents are needed for failed classes?,SAP,SAP,0.6083110043300082,True
+INQ-01938,I'm returning after a break and what should I do about refund method?,Refunds,Refunds,0.7032985493908238,True
+INQ-01073,I'm a new student and does book assistance change if I am enrolled part time? My Pell Grant amount is lower than before.,Grants,Grants,0.8995563398705814,True
+INQ-01729,"I'm a new student and i submitted something for disbursement date, but I do not see an update. My aid shows pending but my balance is due.",Disbursement,Disbursement,0.8552587758014519,True
+INQ-00491,"This is my first semester, and i got an email about identity verification. What does it mean?",Verification,Verification,0.5477785445491394,True
+INQ-00947,"I need this for my classes, so why am I having trouble with entrance counseling?",Loans,Loans,0.25627677278202804,True
+INQ-01126,"Hello, Who do I contact about Cal Grant?",Grants,Grants,0.6727715511246035,True
+INQ-00345,"Good morning, I got an email about tax transcript. What does it mean?",Verification,Verification,0.5025124685348237,True
+INQ-00617,"Good morning, What happens if I ignore the request about failed classes?",SAP,SAP,0.5001886070664388,True
+INQ-00378,I'm a new student and i am confused about verification documents and need the next step. The form keeps getting rejected.,Verification,Verification,0.8417053949130167,True
+INQ-01617,"Hello, How do I handle tuition payment?",Disbursement,Disbursement,0.5724362492486778,True
+INQ-00824,"Hi, My situation changed. Do I need to update anything for loan fees?",Loans,Loans,0.6205241447691913,True
+INQ-01082,I'm worried because how long does Cal Grant usually take?,Grants,Grants,0.5629280754878414,True
+INQ-01209,"I need this for my classes, so does book assistance change if I am enrolled part time?",Grants,Grants,0.3798826110760597,True
+INQ-01485,"I already submitted my paperwork, but who do I contact about merit scholarship? I want to know if this affects my other aid.",Scholarships,Scholarships,0.8182222325994597,True
+INQ-01957,"Good morning, My account shows an issue with refund returned. What do I do next?",Refunds,Refunds,0.5746368708326698,True
+INQ-00881,Can you check what is going on with Master Promissory Note?,Loans,Loans,0.5630979093621453,True
+INQ-00968,"This is my first semester, and does subsidized loan change if I am enrolled part time?",Loans,Loans,0.6170365567565468,True
+INQ-00367,"This is my first semester, and my account shows an issue with identity verification. What do I do next? My parent did not file taxes.",Verification,Verification,0.75377216650363,True
+INQ-00073,"This is my first semester, and who do I contact about parent information? I used last year's application by accident.",FAFSA,FAFSA,0.664675392673758,True
+INQ-00419,"I need this for my classes, so who do I contact about income verification?",Verification,Verification,0.5250697132892272,True
+INQ-00563,"I need this for my classes, so i missed something related to repeated courses. Can it be fixed?",SAP,SAP,0.4380089834317376,True
+INQ-00529,"This is my first semester, and what should I do about fin aid warning?",SAP,SAP,0.4062461003765926,True
+INQ-00602,"Hello, Does contract dismissal change if I am enrolled part time? I have medical documentation for my appeal.",SAP,SAP,0.747308181182749,True
+INQ-01358,"Good morning, Where can I find information about scholarship award letter?",Scholarships,Scholarships,0.676513034685674,True
+INQ-00150,"I need this for my classes, so i missed something related to FAFSA not matching my information. Can it be fixed?",FAFSA,FAFSA,0.6655973314164251,True
+INQ-01907,"Hello, Is there a deadline for refund after disbursement?",Refunds,Refunds,0.618745804371204,True
+INQ-00198,"I need this for my classes, so my situation changed. Do I need to update anything for dependency status?",FAFSA,FAFSA,0.3986015029233801,True
+INQ-01059,"I need this for my classes, so how long does dropped class and grant usually take?",Grants,Grants,0.4428529531429199,True
+INQ-00957,I'm returning after a break and what happens if I ignore the request about loan cancellation?,Loans,Loans,0.6872491141476414,True
+INQ-00829,"Hi, Why am I having trouble with half-time enrollment? I am not sure if I need to be half time.",Loans,Loans,0.7743873718098263,True
+INQ-01707,I'm returning after a break and how do I handle partial disbursement? My aid shows pending but my balance is due.,Disbursement,Disbursement,0.8819255486494477,True
+INQ-01887,I'm worried because is there a deadline for refund preference?,Refunds,Refunds,0.7251600496987225,True
+INQ-01219,"I already submitted my paperwork, but can you tell me why dropped class and grant is still pending? I am taking summer classes too.",Grants,Grants,0.7668534206766612,True
+INQ-01755,"This is my first semester, and i think there is a mistake with book refund.",Refunds,Refunds,0.46791129756041067,True
+INQ-01389,"I need this for my classes, so can outside scholarship affect my financial aid?",Scholarships,Scholarships,0.49640068969877305,True
+INQ-01609,"I'm worried because i submitted something for partial disbursement, but I do not see an update.",Disbursement,Disbursement,0.4585773139852027,True
+INQ-01859,I'm returning after a break and how long does refund preference usually take?,Refunds,Refunds,0.7077813668202463,True
+INQ-00379,"This is my first semester, and does household size change if I am enrolled part time?",Verification,Verification,0.3764017188862538,True
+INQ-01243,"I already submitted my paperwork, but i missed something related to book assistance. Can it be fixed?",Grants,Grants,0.3096778726852199,True
+INQ-00875,I'm a new student and where can I find information about Master Promissory Note?,Loans,Loans,0.5714919245018318,True
+INQ-00958,I'm a new student and i don't understand why subsidized loan changed.,Loans,Loans,0.6056375201137953,True
+INQ-00521,"This is my first semester, and i am confused about financial aid warning and need the next step.",SAP,SAP,0.3444981778738062,True
+INQ-01154,I'm returning after a break and how do I handle summer Pell?,Grants,Grants,0.5221374403983862,True
+INQ-01799,I'm a new student and is there a deadline for missing refund?,Refunds,Refunds,0.7078768970834373,True
+INQ-00098,"Hello, I don't understand why submitting the FAFSA changed.",FAFSA,FAFSA,0.6121895335981798,True
+INQ-01584,I'm worried because who do I contact about summer disbursement?,Disbursement,Disbursement,0.5119765796888983,True
+INQ-01299,I'm worried because what happens if I ignore the request about scholarship refund?,Scholarships,Scholarships,0.5611912315686158,True
+INQ-01112,"This is my first semester, and how do I handle grant adjustment?",Grants,Grants,0.6153323426059087,True
+INQ-00773,Does loan repayment change if I am enrolled part time? I completed entrance counseling but my loan still says pending.,Loans,Loans,0.9330321969692269,True
+INQ-01861,How do I handle refund amount?,Refunds,Refunds,0.7648046840758401,True
+INQ-01549,"Hi, My situation changed. Do I need to update anything for aid paying tuition? My classes already started.",Disbursement,Disbursement,0.684126708889097,True
+INQ-01456,"I already submitted my paperwork, but my situation changed. Do I need to update anything for scholarship eligibility?",Scholarships,Scholarships,0.5631938101728935,True
+INQ-01831,"Hello, I submitted something for refund delay, but I do not see an update.",Refunds,Refunds,0.4405232186627785,True
+INQ-01695,I'm returning after a break and why am I having trouble with summer disbursement? My classes already started.,Disbursement,Disbursement,0.7521038493269844,True
+INQ-01552,I'm returning after a break and i think there is a mistake with delayed disbursement. My aid shows pending but my balance is due.,Disbursement,Disbursement,0.8879304781671894,True
+INQ-01479,I'm a new student and is there a deadline for scholarship award letter?,Scholarships,Scholarships,0.7113013840953324,True
+INQ-01186,I'm returning after a break and what happens if I ignore the request about part-time grant? My Pell Grant amount is lower than before.,Grants,Grants,0.8806557584964633,True
+INQ-00699,"This is my first semester, and i missed something related to SAP appeal. Can it be fixed?",SAP,SAP,0.5229466009742505,True
+INQ-00426,"Hi, I think there is a mistake with non-filing letter. I uploaded documents but the checklist still shows incomplete.",Verification,Verification,0.877939387563059,True
+INQ-01433,"Good morning, Does scholarship application change if I am enrolled part time? The scholarship is not showing on my account.",Scholarships,Scholarships,0.8509090984753713,True
+INQ-00179,"I need this for my classes, so does FAFSA for next academic year change if I am enrolled part time? My FAFSA says processed but my school does not show it.",FAFSA,FAFSA,0.9007253097377267,True
+INQ-01253,I'm a new student and i missed something related to scholorship refund. Can it be fixed?,Scholarships,Refunds,0.32440556623607375,False
+INQ-00600,"I already submitted my paperwork, but i submitted something for major change while on SAP, but I do not see an update.",SAP,SAP,0.6233422213247422,True
+INQ-01955,Where can I find information about remaining balance? I already picked a refund method.,Refunds,Refunds,0.8984858019012023,True
+INQ-00664,"I need this for my classes, so can failed classes affect my financial aid? I changed majors and now I am near maximum timeframe.",SAP,SAP,0.9392139260816316,True
+INQ-00765,I'm worried because can you explain half-time enrollment? I completed entrance counseling but my loan still says pending.,Loans,Loans,0.9453662950111155,True
+INQ-01791,"Hi, What does wrong bank account mean? My aid paid tuition but I have not received the remaining balance.",Refunds,Refunds,0.8722191124556053,True
+INQ-01980,"I'm a new student and i submitted something for remaining balance, but I do not see an update.",Refunds,Refunds,0.32665639810901836,True
+INQ-01047,"Hi, Can you tell me why book assistance is still pending?",Grants,Grants,0.38339386500223754,True
+INQ-00854,"Hello, I am confused about loan limit and need the next step. I want to cancel part of the loan.",Loans,Loans,0.8564562878994705,True
+INQ-00155,"Good morning, My account shows an issue with FAFSA processing status. What do I do next?",FAFSA,FAFSA,0.7338722986941674,True
+INQ-00679,"This is my first semester, and my situation changed. Do I need to update anything for pace completion rate? I have medical documentation for my appeal.",SAP,SAP,0.793337919867806,True
+INQ-01570,I'm a new student and what does partial disbursement mean?,Disbursement,Disbursement,0.5863257038017035,True
+INQ-01696,"I need this for my classes, so how long does aid paying tuition usually take? My aid shows pending but my balance is due.",Disbursement,Disbursement,0.8460322255576924,True
+INQ-01682,"Hello, I am confused about delayed disbursement and need the next step.",Disbursement,Disbursement,0.43341570269490054,True
+INQ-01665,"Hi, Can I still receive aid while waiting on late start class?",Disbursement,Disbursement,0.6978077166935446,True
+INQ-01522,"This is my first semester, and i need help with summer disbursement.",Disbursement,Disbursement,0.534585673515699,True
+INQ-01912,"I already submitted my paperwork, but what does BankMobile refund mean?",Refunds,Refunds,0.628812103848712,True
+INQ-00588,"This is my first semester, and can you check what is going on with financial aid suspension? I changed majors and now I am near maximum timeframe.",SAP,SAP,0.9052760171752384,True
+INQ-00523,"Hello, My account shows an issue with failed classes. What do I do next? I changed majors and now I am near maximum timeframe.",SAP,SAP,0.8951004442160131,True
+INQ-01820,I'm worried because can I still receive aid while waiting on refund tracking?,Refunds,Refunds,0.5333761856750846,True
+INQ-00282,"I need this for my classes, so i am confused about missing signatures and need the next step.",Verification,Verification,0.5198370616773164,True
+INQ-00218,"Good morning, What documents are needed for FAFSA for next academic year?",FAFSA,FAFSA,0.7951747610540041,True
+INQ-01104,"I already submitted my paperwork, but i missed something related to grant paying tuition. Can it be fixed?",Grants,Grants,0.4989430756830366,True
+INQ-00422,"Good morning, My situation changed. Do I need to update anything for income verification? The form keeps getting rejected.",Verification,Verification,0.77230413457421,True
+INQ-01918,"I already submitted my paperwork, but what documents are needed for refund method?",Refunds,Refunds,0.729336213346437,True
+INQ-01408,I'm returning after a break and what documents are needed for scholarship eligibility? I want to know if this affects my other aid.,Scholarships,Scholarships,0.7814992709611195,True
+INQ-00383,"Good morning, Why am I having trouble with IRS data exchange?",Verification,Verification,0.5087578617714389,True
+INQ-01354,"Hi, Can I still receive aid while waiting on scholarship application?",Scholarships,Scholarships,0.5527339407643863,True
+INQ-01963,"This is my first semester, and i got an email about BankMobile refund. What does it mean?",Refunds,Refunds,0.33415377102211435,True
+INQ-00855,How long does parent PLUS loan usually take? I completed entrance counseling but my loan still says pending.,Loans,Loans,0.9301785825207451,True
+INQ-00168,"This is my first semester, and can you check what is going on with FAFSA corrections? I am not sure if my parent accepted the contributor invite.",FAFSA,FAFSA,0.8147854835994283,True
+INQ-01487,"I'm worried because i submitted something for department scholarship, but I do not see an update.",Scholarships,Scholarships,0.5199172814088652,True
+INQ-00315,"This is my first semester, and what documents are needed for tax transcript? The form keeps getting rejected.",Verification,Verification,0.7936896754408705,True
+INQ-01167,I'm worried because can you check what is going on with grant reduction? My Pell Grant amount is lower than before.,Grants,Grants,0.9431551821679182,True
+INQ-01460,"Hi, What should I do about scholarship eligibility? The donor mailed a check to the school.",Scholarships,Scholarships,0.8539589154099589,True
+INQ-00698,"I already submitted my paperwork, but what documents are needed for GPA requirement? I changed majors and now I am near maximum timeframe.",SAP,SAP,0.9067915289926982,True
+INQ-01928,I'm worried because what does refund delay mean?,Refunds,Refunds,0.6925230409403782,True
+INQ-01846,I'm returning after a break and does refund hold change if I am enrolled part time?,Refunds,Refunds,0.5273148175592431,True
+INQ-00715,I'm worried because can you tell me why financial aid warning is still pending?,SAP,SAP,0.27081451086505176,True
+INQ-01914,"Hello, My account shows an issue with refund method. What do I do next? My aid paid tuition but I have not received the remaining balance.",Refunds,Refunds,0.8803707410933795,True
+INQ-01987,I'm a new student and can you check what is going on with refund delay?,Refunds,Refunds,0.5302197451055018,True
+INQ-00646,"Hello, Does SAP appeal change if I am enrolled part time? I have medical documentation for my appeal.",SAP,SAP,0.795669137564552,True
+INQ-01080,I'm a new student and what happens if I ignore the request about summer Pell?,Grants,Grants,0.3266352731259925,True
+INQ-01740,I'm worried because i think there is a mistake with late start class.,Disbursement,Disbursement,0.6936940900565256,True
+INQ-01512,"I'm a new student and i submitted something for late start class, but I do not see an update.",Disbursement,Disbursement,0.6121836921083816,True
+INQ-01434,"I need this for my classes, so i don't understand why scholarship posting changed.",Scholarships,Scholarships,0.7652929257630564,True
+INQ-01070,"Good morning, I got an email about Pell lifetime eligibility. What does it mean? My Pell Grant amount is lower than before.",Grants,Grants,0.8925430880281805,True
+INQ-01956,"Hello, My situation changed. Do I need to update anything for refund returned?",Refunds,Refunds,0.5074847765073225,True
+INQ-01480,I am confused about scholarship portal and need the next step.,Scholarships,Scholarships,0.6803118671058171,True
+INQ-00460,My situation changed. Do I need to update anything for household size?,Verification,Verification,0.39819327754737044,True
+INQ-00141,"Good morning, I think there is a mistake with missing FAFSA.",FAFSA,FAFSA,0.44161088547714134,True
+INQ-01689,"Hello, How do I handle account balance?",Disbursement,Disbursement,0.5722052078791735,True
+INQ-01637,"Hi, What documents are needed for tuition payment? One class starts later than the others.",Disbursement,Disbursement,0.8110464991787975,True
+INQ-01031,"Hi, I am confused about book assistance and need the next step. My Pell Grant amount is lower than before.",Grants,Grants,0.8790295377277658,True
+INQ-00430,"I need this for my classes, so where can I find information about tax transcript?",Verification,Verification,0.5545985802613154,True
+INQ-01879,What should I do about refund preference?,Refunds,Refunds,0.7738450758890958,True
+INQ-01939,"I already submitted my paperwork, but i don't understand why book refund changed.",Refunds,Refunds,0.6241186438083539,True
+INQ-01495,"Good morning, I got an email about scholarship portal. What does it mean?",Scholarships,Scholarships,0.6497662539754293,True
+INQ-00847,I'm returning after a break and how do I handle unsubsidized loan? I want to cancel part of the loan.,Loans,Loans,0.8358371119299887,True
+INQ-00300,"Hi, My situation changed. Do I need to update anything for income verification? I uploaded documents but the checklist still shows incomplete.",Verification,Verification,0.8440176547426891,True
+INQ-01856,"Hi, I submitted something for refund tracking, but I do not see an update. I already picked a refund method.",Refunds,Refunds,0.8434884031887672,True
+INQ-01965,"Hello, I missed something related to refund tracking. Can it be fixed? My bank account changed.",Refunds,Refunds,0.7836325991598801,True
+INQ-00828,"This is my first semester, and i think there is a mistake with half-time enrollment. I completed entrance counseling but my loan still says pending.",Loans,Loans,0.915187371236023,True
+INQ-00972,I'm worried because i don't understand why summer loan changed.,Loans,Loans,0.5811648365817773,True
+INQ-00133,I'm returning after a break and i don't understand why dependency status changed.,FAFSA,FAFSA,0.4273721496174631,True
+INQ-01087,"Hi, My account shows an issue with summer Pell. What do I do next? My Pell Grant amount is lower than before.",Grants,Grants,0.8798187788529688,True
+INQ-00955,I'm returning after a break and i don't understand why student loan application changed.,Loans,Loans,0.5916508884530571,True
+INQ-00778,"This is my first semester, and can I still receive aid while waiting on loan eligibility? I want to cancel part of the loan.",Loans,Loans,0.8029453049880458,True
+INQ-00361,I'm returning after a break and i think there is a mistake with missing signatures.,Verification,Verification,0.4043913301614363,True
+INQ-01007,"Good morning, What should I do about grant adjustment?",Grants,Grants,0.7815527786745133,True
+INQ-00096,"I already submitted my paperwork, but what happens if I ignore the request about parent information? I used last year's application by accident.",FAFSA,FAFSA,0.6714307110690448,True
+INQ-00374,"Good morning, What should I do about parent tax information?",Verification,Verification,0.5876344022475454,True
+INQ-01187,"Good morning, Can you tell me why summer Pell is still pending? My enrollment changed after census.",Grants,Grants,0.7040023292255831,True
+INQ-01244,I'm returning after a break and what does grant paying tuition mean?,Grants,Grants,0.7054867932765365,True
+INQ-01119,I'm worried because can you check what is going on with Pell lifetime eligibility?,Grants,Grants,0.6014044807519568,True
+INQ-00036,"Hi, Can you explain FAFSA contributor invite?",FAFSA,FAFSA,0.6429175156901861,True
+INQ-01025,"Hello, How do I handle grant eligibility?",Grants,Grants,0.7248016695188868,True
+INQ-01211,"I need this for my classes, so i don't understand why grant paying tuition changed.",Grants,Grants,0.5723008439749806,True
+INQ-00866,"I need this for my classes, so how do I handle half-time enrollment?",Loans,Loans,0.41008042863698935,True
+INQ-00974,I'm worried because does loan cancellation change if I am enrolled part time? I am not sure if I need to be half time.,Loans,Loans,0.887053866301915,True
+INQ-01441,"I already submitted my paperwork, but why am I having trouble with scholorship check?",Scholarships,Scholarships,0.16282338296395749,True
+INQ-00123,"This is my first semester, and can you check what is going on with FAFSA signature? I am not sure if my parent accepted the contributor invite.",FAFSA,FAFSA,0.8077392371917239,True
+INQ-02000,"I already submitted my paperwork, but how long does refund tracking usually take?",Refunds,Refunds,0.710225830129902,True
+INQ-00557,"I already submitted my paperwork, but can you check what is going on with withdrawals?",SAP,SAP,0.30573704450971717,True
+INQ-01381,"Hello, What should I do about merit scholarship? The scholarship is not showing on my account.",Scholarships,Scholarships,0.8981309539459059,True
+INQ-00127,I'm returning after a break and i need help with FAFSA processing status.,FAFSA,FAFSA,0.7818142303597536,True
+INQ-00534,I'm a new student and why am I having trouble with repeated courses? I have medical documentation for my appeal.,SAP,SAP,0.8187016787952605,True
+INQ-00791,"This is my first semester, and i submitted something for summer loan, but I do not see an update.",Loans,Loans,0.4951036217670277,True
+INQ-01797,"I need this for my classes, so can you check what is going on with wrong bank account?",Refunds,Refunds,0.4137885434821703,True
+INQ-00052,"This is my first semester, and what documents are needed for FAFSA confirmation page?",FAFSA,FAFSA,0.6248397653644018,True
+INQ-01742,"Hello, How do I handle class schedule change?",Disbursement,Disbursement,0.7588197433197953,True
+INQ-01863,I'm worried because i am confused about book refund and need the next step. My bank account changed.,Refunds,Refunds,0.771453263875647,True
+INQ-00329,"Hello, I submitted something for income verification, but I do not see an update.",Verification,Verification,0.5509046068565174,True
+INQ-00289,I'm a new student and my situation changed. Do I need to update anything for verification processing time?,Verification,Verification,0.39509185640428374,True
+INQ-01779,What documents are needed for financial aid refund?,Refunds,Refunds,0.7608306432965983,True
+INQ-00307,What does IRS data exchange mean? My parent did not file taxes.,Verification,Verification,0.8753651741325991,True
+INQ-01041,"Good morning, I submitted something for grant disappeared, but I do not see an update. My enrollment changed after census.",Grants,Grants,0.7845953145385025,True
+INQ-01703,I'm worried because can you tell me why partial disbursement is still pending? My classes already started.,Disbursement,Disbursement,0.7331243150207867,True
+INQ-00570,I'm returning after a break and i got an email about SAP appeal. What does it mean?,SAP,SAP,0.6398886061128295,True
+INQ-00184,"I need this for my classes, so my situation changed. Do I need to update anything for submitting the FAFSA? I am not sure if my parent accepted the contributor invite.",FAFSA,FAFSA,0.8454592348406722,True
+INQ-01990,I'm returning after a break and how long does financial aid refund usually take?,Refunds,Refunds,0.6037732399837445,True
+INQ-00368,I'm returning after a break and i missed something related to uploading documents. Can it be fixed?,Verification,Verification,0.42777460033116216,True
+INQ-00293,"This is my first semester, and where can I find information about dependent verification?",Verification,Verification,0.5717057817552025,True
+INQ-01723,I'm returning after a break and what should I do about late start class? My aid shows pending but my balance is due.,Disbursement,Disbursement,0.8891908985220204,True
+INQ-01591,"Good morning, Where can I find information about disbursement date?",Disbursement,Disbursement,0.6794672370875777,True
+INQ-01403,"This is my first semester, and i missed something related to scholarship refund. Can it be fixed? I want to know if this affects my other aid.",Scholarships,Scholarships,0.7439571553286614,True
+INQ-00999,"Hello, Does loan limit change if I am enrolled part time? I completed entrance counseling but my loan still says pending.",Loans,Loans,0.914133683068969,True
+INQ-01513,I'm worried because can you tell me why account balance is still pending?,Disbursement,Disbursement,0.5462394352770197,True
+INQ-00877,"This is my first semester, and what should I do about student loan application?",Loans,Loans,0.5933385368063074,True
+INQ-01150,I am confused about Pell Grant amount and need the next step.,Grants,Grants,0.8053486586952707,True
+INQ-00227,"Hi, I don't understand why parent information changed. I used last year's application by accident.",FAFSA,FAFSA,0.7492738210481177,True
+INQ-00056,I'm returning after a break and how do I handle FAFSA signature? My FAFSA says processed but my school does not show it.,FAFSA,FAFSA,0.8792593641029465,True
+INQ-01626,"Good morning, How long does tuition payment usually take?",Disbursement,Disbursement,0.5716007780620908,True
+INQ-00091,I'm a new student and where can I find information about FAFSA not matching my information?,FAFSA,FAFSA,0.7029961087902943,True
+INQ-01711,I'm returning after a break and why am I having trouble with summer disbursement?,Disbursement,Disbursement,0.5480588236662874,True
+INQ-00283,I'm returning after a break and what documents are needed for missing signatures?,Verification,Verification,0.5097609548248317,True
+INQ-00899,"I already submitted my paperwork, but can loan repayment affect my financial aid?",Loans,Loans,0.5066974313335046,True
+INQ-01435,"Hi, What happens if I ignore the request about scholarship portal? I want to know if this affects my other aid.",Scholarships,Scholarships,0.8203165054284897,True
+INQ-01640,How do I handle aid release?,Disbursement,Disbursement,0.6367917957047791,True
+INQ-01904,"Hello, I missed something related to refund tracking. Can it be fixed?",Refunds,Refunds,0.5339584287798674,True
+INQ-00576,I'm worried because my situation changed. Do I need to update anything for academic plan?,SAP,SAP,0.396124829007231,True
+INQ-01431,I'm returning after a break and how do I handle scholarship portal?,Scholarships,Scholarships,0.5924886861385862,True
+INQ-00538,I'm worried because who do I contact about maximum timeframe?,SAP,SAP,0.610205618458093,True
+INQ-00330,I'm returning after a break and can you check what is going on with missing signatures?,Verification,Verification,0.4998265523349123,True
+INQ-01540,I'm worried because i am confused about aid release and need the next step.,Disbursement,Disbursement,0.4339237705300266,True
+INQ-00677,I'm a new student and does SAP appeal change if I am enrolled part time?,SAP,SAP,0.47650945956843194,True
+INQ-00802,I'm a new student and how long does loan disbursement usually take? I completed entrance counseling but my loan still says pending.,Loans,Loans,0.9022372692277942,True
+INQ-01828,I'm a new student and my account shows an issue with BankMobile refund. What do I do next?,Refunds,Refunds,0.544891900787642,True
+INQ-01260,"I need this for my classes, so i am confused about scholarship posting and need the next step.",Scholarships,Scholarships,0.6077756893760687,True
+INQ-00436,What should I do about IRS data exchange?,Verification,Verification,0.517372272258051,True
+INQ-00193,I'm a new student and what documents are needed for FAFSA for next academic year?,FAFSA,FAFSA,0.8117644183285504,True
+INQ-01794,I am confused about refund returned and need the next step. My bank account changed.,Refunds,Refunds,0.853361996347224,True
+INQ-01899,Why am I having trouble with refund amount?,Refunds,Refunds,0.742761188721157,True
+INQ-01181,Where can I find information about grant adjustment?,Grants,Grants,0.7408507108881927,True
+INQ-01590,I'm worried because i think there is a mistake with aid paying tuition. One class starts later than the others.,Disbursement,Disbursement,0.8720875552740367,True
+INQ-00083,"I need this for my classes, so i don't understand why FAFSA renewal changed.",FAFSA,FAFSA,0.5111815088516332,True
+INQ-01088,I'm worried because is there a deadline for grant disappeared?,Grants,Grants,0.6741465758879036,True
+INQ-01807,"I already submitted my paperwork, but can I still receive aid while waiting on missing refund?",Refunds,Refunds,0.5784982720268101,True
+INQ-00594,"Hi, I missed something related to contract dismissal. Can it be fixed?",SAP,SAP,0.3406452116186831,True
+INQ-00277,"Good morning, I need help with non-filing letter. The form keeps getting rejected.",Verification,Verification,0.8532764715578395,True
+INQ-01143,I'm a new student and can you explain book assistance? My Pell Grant amount is lower than before.,Grants,Grants,0.9179981576881352,True
+INQ-00833,I'm a new student and i got an email about unsubsidized loan. What does it mean? I am not sure if I need to be half time.,Loans,Loans,0.8604075696609301,True
+INQ-01643,I'm worried because what should I do about aid paying tuition?,Disbursement,Disbursement,0.6154023945860301,True
+INQ-01325,"Hello, What does scholarship check mean?",Scholarships,Scholarships,0.7985950557438165,True
+INQ-00483,I'm worried because what documents are needed for non-filing letter?,Verification,Verification,0.6801330641351325,True
+INQ-00281,How long does tax transcript usually take?,Verification,Verification,0.55499466986743,True
+INQ-01149,"I need this for my classes, so my situation changed. Do I need to update anything for grant paying tuition? My Pell Grant amount is lower than before.",Grants,Grants,0.8900809435318734,True
+INQ-01852,"Good morning, What documents are needed for refund hold?",Refunds,Refunds,0.6195445607201329,True
+INQ-00973,"I submitted something for unsubsidized loan, but I do not see an update. I completed entrance counseling but my loan still says pending.",Loans,Loans,0.8994409430259742,True
+INQ-01015,"Hello, I submitted something for part-time grant, but I do not see an update.",Grants,Grants,0.5197081258189921,True
+INQ-00174,"Hello, I don't understand why missing FAFSA changed.",FAFSA,FAFSA,0.45411095018802566,True
+INQ-01568,I'm a new student and can I still receive aid while waiting on aid not posted? One class starts later than the others.,Disbursement,Disbursement,0.8147575987010206,True
+INQ-00451,I'm worried because who do I contact about verification documents?,Verification,Verification,0.6415208498232394,True
+INQ-01024,Does grant disappeared change if I am enrolled part time?,Grants,Grants,0.7224362199313723,True
+INQ-00108,My situation changed. Do I need to update anything for FASFA contributor invite? My FASFA says processed but my school does not show it.,FAFSA,FAFSA,0.734016012514423,True
+INQ-00111,"I submitted something for FAFSA corrections, but I do not see an update. I am not sure if my parent accepted the contributor invite.",FAFSA,FAFSA,0.906395090118028,True
+INQ-01527,"I need this for my classes, so how long does pending aid usually take?",Disbursement,Disbursement,0.4682711401677388,True
+INQ-00404,"This is my first semester, and where can I find information about verification documents? I uploaded documents but the checklist still shows incomplete.",Verification,Verification,0.8999679379755137,True
+INQ-00857,"This is my first semester, and can you explain half-time enrollment?",Loans,Loans,0.5870849612413412,True
+INQ-00902,"I already submitted my paperwork, but what happens if I ignore the request about Master Promissory Note?",Loans,Loans,0.5790797476559401,True
+INQ-00550,"I already submitted my paperwork, but i got an email about major change while on SAP. What does it mean?",SAP,SAP,0.6801451994760533,True
+INQ-00090,I'm worried because is there a deadline for parent information? My FAFSA says processed but my school does not show it.,FAFSA,FAFSA,0.8406510913609219,True
+INQ-00408,"I need this for my classes, so i submitted something for tax transcript, but I do not see an update.",Verification,Verification,0.44167510691735806,True
+INQ-00034,I'm a new student and what documents are needed for student aid index?,FAFSA,FAFSA,0.43341757222236843,True
+INQ-00392,"Hello, My situation changed. Do I need to update anything for parent tax information? My parent did not file taxes.",Verification,Verification,0.7341686657649384,True
+INQ-00687,"Hi, I am confused about academic plan and need the next step. I failed two classes last semester.",SAP,SAP,0.703338234413873,True
+INQ-00414,I'm returning after a break and does household size change if I am enrolled part time?,Verification,Verification,0.4355368962909594,True
+INQ-00655,"Hi, I missed something related to appeal documents. Can it be fixed?",SAP,SAP,0.4187488270313927,True
+INQ-00574,I don't understand why regaining eligibility changed.,SAP,SAP,0.43770269982437715,True
+INQ-01715,"Good morning, Where can I find information about fees paid by aid?",Disbursement,Disbursement,0.5895191746080678,True
+INQ-01159,"Hi, I don't understand why part-time grant changed.",Grants,Grants,0.6991706354812125,True
+INQ-00808,"I need this for my classes, so how do I handle summer loan?",Loans,Loans,0.5104707511087111,True
+INQ-00960,I'm worried because i don't understand why Master Promissory Note changed.,Loans,Loans,0.5521186262131259,True
+INQ-01520,"I already submitted my paperwork, but i need help with late start class.",Disbursement,Disbursement,0.6507942639080317,True
+INQ-00895,"Hi, I think there is a mistake with Master Promissory Note.",Loans,Loans,0.5724549895000712,True
+INQ-00680,I'm a new student and what happens if I ignore the request about financial aid suspension?,SAP,SAP,0.4823760640581871,True
+INQ-01067,I'm returning after a break and where can I find information about grant eligibility?,Grants,Grants,0.6770916324498557,True
+INQ-01765,"This is my first semester, and i missed something related to refund hold. Can it be fixed?",Refunds,Refunds,0.3774388557404456,True
+INQ-01216,I'm returning after a break and how do I handle state grant?,Grants,Grants,0.7240240385002068,True

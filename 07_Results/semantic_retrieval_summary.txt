@@ -1,0 +1,69 @@
+PHASE 3 SEMANTIC RETRIEVAL RESULTS
+============================================================
+Embedding model: sentence-transformers/all-MiniLM-L6-v2
+Knowledge-base documents: 8
+Categories represented: 8
+Embedding dimensions: 384
+Test queries: 8
+Correct retrievals: 6
+Retrieval accuracy: 0.7500
+Average similarity score: 0.5933
+Average retrieval time: 0.013088 seconds
+
+RETRIEVAL TEST RESULTS
+
+Query: How do I submit the FAFSA and add my school?
+Expected category: FAFSA
+Retrieved category: FAFSA
+Retrieved document: DOC-001 — FAFSA Application Overview
+Similarity score: 0.6973
+Correct: True
+
+Query: Why was I selected for verification and what documents do I need?
+Expected category: Verification
+Retrieved category: Verification
+Retrieved document: DOC-002 — Verification Guidance
+Similarity score: 0.4701
+Correct: True
+
+Query: Can I keep receiving aid if I am not meeting satisfactory academic progress?
+Expected category: SAP
+Retrieved category: Disbursement
+Retrieved document: DOC-007 — Financial Aid Disbursement Overview
+Similarity score: 0.4562
+Correct: False
+
+Query: What do I need to do before receiving a federal student loan?
+Expected category: Loans
+Retrieved category: Loans
+Retrieved document: DOC-004 — Federal Direct Loan Overview
+Similarity score: 0.6614
+Correct: True
+
+Query: Am I eligible for a Pell Grant and do I have to repay it?
+Expected category: Grants
+Retrieved category: Grants
+Retrieved document: DOC-005 — Federal Pell Grant Overview
+Similarity score: 0.7147
+Correct: True
+
+Query: Do I need to report an outside scholarship to my financial aid office?
+Expected category: Scholarships
+Retrieved category: Scholarships
+Retrieved document: DOC-006 — Scholarship Overview
+Similarity score: 0.5943
+Correct: True
+
+Query: When will my financial aid be applied to my tuition charges?
+Expected category: Disbursement
+Retrieved category: Disbursement
+Retrieved document: DOC-007 — Financial Aid Disbursement Overview
+Similarity score: 0.5671
+Correct: True
+
+Query: When will I receive the remaining money after my school charges are paid?
+Expected category: Refunds
+Retrieved category: Disbursement
+Retrieved document: DOC-007 — Financial Aid Disbursement Overview
+Similarity score: 0.5852
+Correct: False

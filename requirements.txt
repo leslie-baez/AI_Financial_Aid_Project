@@ -1,0 +1,14 @@
+pandas
+numpy
+openpyxl
+sqlalchemy
+
+scikit-learn
+nltk
+sentence-transformers
+
+streamlit
+plotly
+matplotlib
+
+mysql-connector-python

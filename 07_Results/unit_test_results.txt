@@ -1,0 +1,25 @@
+/Users/lesliebaez/Desktop/AI_Financial_Aid_Project/venv/lib/python3.13/site-packages/joblib/numpy_pickle.py:207: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  array.shape = self.shape
+/Users/lesliebaez/Desktop/AI_Financial_Aid_Project/venv/lib/python3.13/site-packages/joblib/numpy_pickle.py:204: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  array.shape = self.shape[::-1]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 8137.22it/s]
+test_disbursement_rule (__main__.TestHybridRetrievalService.test_disbursement_rule) ... ok
+test_empty_question_rejected (__main__.TestHybridRetrievalService.test_empty_question_rejected) ... ok
+test_fafsa_rule (__main__.TestHybridRetrievalService.test_fafsa_rule) ... ok
+test_grant_rule (__main__.TestHybridRetrievalService.test_grant_rule) ... ok
+test_loan_rule (__main__.TestHybridRetrievalService.test_loan_rule) ... ok
+test_refund_rule (__main__.TestHybridRetrievalService.test_refund_rule) ... ok
+test_retrieval_matches_selected_category (__main__.TestHybridRetrievalService.test_retrieval_matches_selected_category) ... ok
+test_retrieval_result_fields (__main__.TestHybridRetrievalService.test_retrieval_result_fields) ... ok
+test_routing_normalizes_input (__main__.TestHybridRetrievalService.test_routing_normalizes_input) ... ok
+test_sap_rule (__main__.TestHybridRetrievalService.test_sap_rule) ... ok
+test_scholarship_rule (__main__.TestHybridRetrievalService.test_scholarship_rule) ... ok
+test_verification_rule (__main__.TestHybridRetrievalService.test_verification_rule) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.929s
+
+OK

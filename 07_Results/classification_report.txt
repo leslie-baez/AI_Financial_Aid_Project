@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+Disbursement     0.9804    1.0000    0.9901        50
+       FAFSA     1.0000    1.0000    1.0000        50
+      Grants     1.0000    1.0000    1.0000        50
+       Loans     1.0000    1.0000    1.0000        50
+     Refunds     0.9804    1.0000    0.9901        50
+         SAP     1.0000    0.9800    0.9899        50
+Scholarships     1.0000    0.9800    0.9899        50
+Verification     1.0000    1.0000    1.0000        50
+
+    accuracy                         0.9950       400
+   macro avg     0.9951    0.9950    0.9950       400
+weighted avg     0.9951    0.9950    0.9950       400

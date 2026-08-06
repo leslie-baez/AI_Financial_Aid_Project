@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "passed_tests": 32,
+  "total_tests": 32,
+  "summary": "All 32 core end-to-end integration tests passed successfully."
+}

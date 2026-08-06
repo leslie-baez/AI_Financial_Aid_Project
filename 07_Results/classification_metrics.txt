@@ -1,0 +1,13 @@
+PHASE 3 CLASSIFICATION RESULTS
+============================================================
+Training records: 1,600
+Testing records: 400
+TF-IDF features: 1,438
+Training time: 0.0395 seconds
+Prediction time: 0.0004 seconds
+Average prediction time: 0.000001 seconds
+
+Accuracy: 0.9950
+Weighted Precision: 0.9951
+Weighted Recall: 0.9950
+Weighted F1 Score: 0.9950

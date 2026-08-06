@@ -1,0 +1,30 @@
+PHASE 3 PREPROCESSING SUMMARY
+============================================================
+Original rows: 2,000
+Processed rows: 2,000
+Training rows: 1,600
+Testing rows: 400
+Empty cleaned inquiries: 0
+Duplicate inquiry IDs: 0
+
+TRAINING CATEGORY COUNTS
+Category
+Disbursement    200
+FAFSA           200
+Grants          200
+Loans           200
+Refunds         200
+SAP             200
+Scholarships    200
+Verification    200
+
+TESTING CATEGORY COUNTS
+Category
+Disbursement    50
+FAFSA           50
+Grants          50
+Loans           50
+Refunds         50
+SAP             50
+Scholarships    50
+Verification    50

@@ -1,0 +1,41 @@
+test_id,test_type,question,expected_category,expected_document_id,notes
+E2E-001,core,How do I complete the FAFSA and add my college?,FAFSA,DOC-001,Direct FAFSA application question
+E2E-002,core,Where do I list my school code on the federal aid application?,FAFSA,DOC-001,FAFSA phrasing without exact acronym emphasis
+E2E-003,core,Do I have to submit a new FAFSA every year?,FAFSA,DOC-001,Annual application question
+E2E-004,core,How can I correct information on my FAFSA?,FAFSA,DOC-001,FAFSA correction question
+E2E-005,core,Why was I selected for verification?,Verification,DOC-002,Direct verification question
+E2E-006,core,What documents do I need to verify my financial aid application?,Verification,DOC-002,Verification document question
+E2E-007,core,My school says my FAFSA information must be confirmed. What do I do?,Verification,DOC-002,Paraphrased verification question
+E2E-008,core,How long does financial aid verification take?,Verification,DOC-002,Verification timing question
+E2E-009,core,How do I appeal my SAP status?,SAP,DOC-003,SAP appeal question
+E2E-010,core,What happens if I am not making satisfactory academic progress?,SAP,DOC-003,Full SAP term
+E2E-011,core,Can I receive aid while I am on academic probation?,SAP,DOC-003,Academic probation question
+E2E-012,core,How is maximum timeframe calculated for financial aid?,SAP,DOC-003,Maximum timeframe question
+E2E-013,core,What do I need to do before receiving a federal student loan?,Loans,DOC-004,General loan requirement question
+E2E-014,core,What is the difference between subsidized and unsubsidized loans?,Loans,DOC-004,Loan type comparison
+E2E-015,core,Why do I need to complete entrance counseling?,Loans,DOC-004,Entrance counseling question
+E2E-016,core,Where do I sign my master promissory note for my student loan?,Loans,DOC-004,Promissory note question
+E2E-017,core,Why haven't I received my Pell Grant?,Grants,DOC-005,Pell Grant timing question
+E2E-018,core,Do I have to repay a federal grant?,Grants,DOC-005,Grant repayment question
+E2E-019,core,How is my Pell Grant amount determined?,Grants,DOC-005,Pell amount question
+E2E-020,core,Can my enrollment level change my grant amount?,Grants,DOC-005,Enrollment and grant question
+E2E-021,core,How can I apply for scholarships?,Scholarships,DOC-006,Scholarship application question
+E2E-022,core,Do I need to report an outside scholarship?,Scholarships,DOC-006,Outside scholarship question
+E2E-023,core,Where can I find scholarship opportunities?,Scholarships,DOC-006,Scholarship search question
+E2E-024,core,Will a scholarship reduce my other financial aid?,Scholarships,DOC-006,Scholarship coordination question
+E2E-025,core,When will my financial aid be applied to my tuition?,Disbursement,DOC-007,Disbursement timing question
+E2E-026,core,Why has my aid not disbursed to my student account?,Disbursement,DOC-007,Delayed disbursement question
+E2E-027,core,What does financial aid disbursement mean?,Disbursement,DOC-007,Disbursement definition
+E2E-028,core,Will aid disburse if I have late-start classes?,Disbursement,DOC-007,Late-start course question
+E2E-029,core,When will I receive my financial aid refund?,Refunds,DOC-008,Refund timing question
+E2E-030,core,How do I receive the remaining money after tuition is paid?,Refunds,DOC-008,Credit balance paraphrase
+E2E-031,core,What is a financial aid credit balance?,Refunds,DOC-008,Credit balance definition
+E2E-032,core,Why is my refund smaller than I expected?,Refunds,DOC-008,Refund amount question
+ROB-001,robustness,I need help with my aid.,,,Vague question; system should complete without crashing
+ROB-002,robustness,Why is my fafsa stil procesing?,FAFSA,DOC-001,Typographical errors
+ROB-003,robustness,Can I appeal SAP and also ask about my refund?,SAP,DOC-003,Mixed-topic question; SAP rule appears first
+ROB-004,robustness,What is the cafeteria menu today?,,,Out-of-domain question; current system should still fail gracefully without crashing
+ROB-005,robustness,REFUND!!! When money coming??,Refunds,DOC-008,Informal punctuation and grammar
+ROB-006,robustness,I was selected to verify my application but I do not understand why.,Verification,DOC-002,Verification paraphrase
+ROB-007,robustness,My aid was credited to my account but I have not received the extra money.,Refunds,DOC-008,Disbursement/refund distinction; refund rule should win
+ROB-008,robustness,Can you explain financial aid to me?,,,Broad question; system should complete without crashing

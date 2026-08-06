@@ -1,0 +1,12 @@
+AidPilot Phase 5 Performance Test
+
+Total requests: 100
+Successful requests: 100
+Failed requests: 0
+Success rate: 100.00%
+
+Total execution time: 0.5403 seconds
+Average response time: 0.0054 seconds
+Median response time: 0.0040 seconds
+95th percentile response time: 0.0088 seconds
+Maximum response time: 0.0745 seconds
