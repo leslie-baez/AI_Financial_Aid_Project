@@ -321,7 +321,7 @@ No personally identifiable information (PII), student records, or institutional 
 
 Copyright © 2026 Leslie Baez.
 
-This repository is provided for portfolio and educational purposes. Please do not redistribute or reuse substantial portions without permission.
+This repository is provided for portfolio and educational purposes. Unauthorized redistribution or reuse of substantial portions of this work is not permitted without prior written permission from the author.
 
 ---
 
